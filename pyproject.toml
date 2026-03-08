@@ -1,0 +1,22 @@
+[project]
+name = "hck"
+version = "0.1.0"
+description = "Hackeriet cli"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "click>=8.1.8",
+    "iterfzf>=1.9.0.67.0",
+    "platformdirs>=4.9.4",
+    "pydantic>=2.12.5",
+]
+
+[build-system]
+requires = ["flit_core<4"]
+build-backend = "flit_core.buildapi"
+
+[tool.flit.sdist]
+include = ["src/"]
+
+[project.scripts]
+hck = "hck.cli:cli"
